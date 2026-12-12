@@ -1,0 +1,210 @@
+[
+  {
+    "id": "IST401",
+    "code": "IST401",
+    "name": "Çok Değişkenli İstatistiksel Yöntemler",
+    "instructor": "Department Faculty",
+    "color": "#125b48",
+    "bgLight": "#e8f5ef",
+    "obsidianFolder": "Dersler/IST401 - Çok Değişkenli İstatistiksel Yöntemler",
+    "slots": [
+      {
+        "day": "Pazartesi",
+        "dayIndex": 1,
+        "start": "09:00",
+        "end": "11:50",
+        "room": "İSTATİSTİK İST 2"
+      },
+      {
+        "day": "Cuma",
+        "dayIndex": 5,
+        "start": "09:00",
+        "end": "11:50",
+        "room": "İSTATİSTİK LAB 1"
+      }
+    ],
+    "topics": [
+      "Matris Cebiri & Kovaryans Matrisi",
+      "Çok Değişkenli Normal Dağılım",
+      "Hotelling T² & MANOVA",
+      "Temel Bileşenler Analizi (PCA)",
+      "Faktör Analizi (FA)",
+      "Kümeleme Analizi (Cluster Analysis)",
+      "Diskriminant Analizi"
+    ]
+  },
+  {
+    "id": "IST301",
+    "code": "IST301",
+    "name": "Örnekleme Kuramı",
+    "instructor": "Department Faculty",
+    "color": "#2563eb",
+    "bgLight": "#eff6ff",
+    "obsidianFolder": "Dersler/IST301 - Örnekleme Kuramı",
+    "slots": [
+      {
+        "day": "Pazartesi",
+        "dayIndex": 1,
+        "start": "13:00",
+        "end": "14:50",
+        "room": "İSTATİSTİK İST 2"
+      },
+      {
+        "day": "Çarşamba",
+        "dayIndex": 3,
+        "start": "16:00",
+        "end": "17:50",
+        "room": "İSTATİSTİK İST 1"
+      }
+    ],
+    "topics": [
+      "Örnekleme Hatası & Kapsam",
+      "Basit Rasgele Örnekleme (BRÖ)",
+      "Oran ve Toplam Tahmin Edicileri",
+      "Tabakalı Rasgele Örnekleme",
+      "Neyman Optimal Dağıtımı",
+      "Sistematik Örnekleme",
+      "Küme Örneklemesi"
+    ]
+  },
+  {
+    "id": "IST403",
+    "code": "IST403",
+    "name": "İstatistiksel Deney Tasarımı",
+    "instructor": "Department Faculty",
+    "color": "#7c3aed",
+    "bgLight": "#f5f3ff",
+    "obsidianFolder": "Dersler/IST403 - İstatistiksel Deney Tasarımı",
+    "slots": [
+      {
+        "day": "Salı",
+        "dayIndex": 2,
+        "start": "15:00",
+        "end": "16:50",
+        "room": "İSTATİSTİK İST 2"
+      },
+      {
+        "day": "Çarşamba",
+        "dayIndex": 3,
+        "start": "14:00",
+        "end": "15:50",
+        "room": "İSTATİSTİK İST 2"
+      }
+    ],
+    "topics": [
+      "Deney Tasarımının 3 Temel İlkesi",
+      "Tek Faktörlü ANOVA (F Testi)",
+      "Çoklu Karşılaştırma (Tukey HSD / Scheffe)",
+      "Rastgele Tam Blok Deseni (RCBD)",
+      "Latin Kareleri",
+      "2^k Faktöriyel Tasarımlar",
+      "Tepki Yüzey Yöntemleri (RSM)"
+    ]
+  },
+  {
+    "id": "IST333",
+    "code": "IST333",
+    "name": "Kategorik Veri Analizi",
+    "instructor": "Department Faculty",
+    "color": "#d97706",
+    "bgLight": "#fffbeb",
+    "obsidianFolder": "Dersler/IST333 - Kategorik Veri Analizi",
+    "slots": [
+      {
+        "day": "Perşembe",
+        "dayIndex": 4,
+        "start": "13:00",
+        "end": "15:50",
+        "room": "İSTATİSTİK İST 1"
+      }
+    ],
+    "topics": [
+      "2x2 Kontenjans Tabloları",
+      "Pearson Ki-Kare & Olabilirlik Oranı Testi",
+      "Odds Oranı & Bağıl Risk",
+      "İkili Lojistik Regresyon",
+      "Çok Terimli (Multinomial) Regresyon",
+      "Sıralı (Ordinal) Regresyon",
+      "Log-Lineer Modeller"
+    ]
+  },
+  {
+    "id": "IST331",
+    "code": "IST331",
+    "name": "Kamuoyu ve Pazar Araştırmaları",
+    "instructor": "Department Faculty",
+    "color": "#059669",
+    "bgLight": "#ecfdf5",
+    "obsidianFolder": "Dersler/IST331 - Kamuoyu ve Pazar Araştırmaları",
+    "slots": [
+      {
+        "day": "Cuma",
+        "dayIndex": 5,
+        "start": "14:00",
+        "end": "15:50",
+        "room": "İSTATİSTİK İST 2"
+      }
+    ],
+    "topics": [
+      "Araştırma Süreci ve Problem Tanımı",
+      "Anket Formu ve Soru Türleri",
+      "Likert & Semantik Farklılık Ölçekleri",
+      "Saha Örneklemesi ve Kota Uygulamaları",
+      "Veri Temizleme & Ağırlıklandırma",
+      "Pazar Segmentasyonu",
+      "Araştırma Raporlama İlkeleri"
+    ]
+  },
+  {
+    "id": "IST345",
+    "code": "IST345",
+    "name": "Sigorta İşletmeciliği",
+    "instructor": "Department Faculty",
+    "color": "#dc2626",
+    "bgLight": "#fef2f2",
+    "obsidianFolder": "Dersler/IST345 - Sigorta İşletmeciliği",
+    "slots": [
+      {
+        "day": "Pazartesi",
+        "dayIndex": 1,
+        "start": "15:00",
+        "end": "16:50",
+        "room": "İSTATİSTİK İST 3"
+      }
+    ],
+    "topics": [
+      "Risk Kavramı & Aktüeryal Temeller",
+      "Sigortanın Temel Hukuki Prensipleri",
+      "Hayat & Hayat Dışı Sigortacılık",
+      "Prim Fiyatlama & Hasar Prim Oranları",
+      "Reasürans Mekanizmaları",
+      "Rezerv ve Teknik Karşılıklar"
+    ]
+  },
+  {
+    "id": "ODB293S",
+    "code": "ODB293S",
+    "name": "İstanbul Müzeleri Koleksiyon, Kent, Bellek",
+    "instructor": "Department Faculty",
+    "color": "#4f46e5",
+    "bgLight": "#eef2ff",
+    "obsidianFolder": "Dersler/ODB293S - İstanbul Müzeleri Koleksiyon, Kent, Bellek",
+    "slots": [
+      {
+        "day": "Çarşamba",
+        "dayIndex": 3,
+        "start": "10:00",
+        "end": "11:50",
+        "room": "MSGSÜ - Online"
+      }
+    ],
+    "topics": [
+      "Müze Kavramının Doğuşu ve Evrimi",
+      "Osmanlı Dönemi ve Osman Hamdi Bey",
+      "İstanbul Arkeoloji Müzeleri Koleksiyonu",
+      "Modern ve Çağdaş Sanat Müzeleri",
+      "Kent Belleği ve Kültürel Miras",
+      "Müzelerde Sergileme ve Küratöryel Yaklaşımlar"
+    ]
+  }
+]
